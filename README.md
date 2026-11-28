@@ -1,26 +1,28 @@
 # Jay Prakash — Animated Sliced E-Signature
 
-High-resolution **Animated PNG (APNG)** of Jay Prakash's 4-slice diagonal signature portrait with a dark obsidian gradient and warm golden-amber studio spotlight.
+High-resolution **4-slice diagonal signature** portrait of Jay Prakash with a dark obsidian gradient and warm golden-amber studio spotlight.
 
 ## Files
 
-- `jay-sliced-signature-animated.png` — `650 × 640` px, 30 fps looping Animated PNG (APNG) with transparent background and soft drop shadow.
+- `jay-sliced-signature-animated.gif` — `650 × 640` px looping Animated GIF (best for **Gmail & HubSpot Email Signatures**).
+- `jay-sliced-signature-animated.png` — `650 × 640` px, 30 fps looping Animated PNG (APNG) with transparent background.
+- `jay-sliced-signature.png` — `1040 × 960` px static high-resolution transparent PNG.
 
-## Usage
+## Direct Image URLs (HubSpot / Email / Web)
 
-### HTML / Markdown Embed
+- **GIF (Recommended for HubSpot & Gmail):**
+  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature-animated.gif`
+- **Animated PNG (APNG):**
+  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature-animated.png`
+- **Static PNG:**
+  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature.png`
+
+## HTML / Markdown Usage
+
 ```html
 <img
-  src="./jay-sliced-signature-animated.png"
-  alt="Jay Prakash Animated Signature"
+  src="https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature-animated.gif"
+  alt="Jay Prakash Signature"
   width="224"
 />
 ```
-
-```markdown
-![Jay Prakash Animated Signature](./jay-sliced-signature-animated.png)
-```
-
-## Notes
-
-- Supports full alpha transparency and smooth cubic-bezier slice entrance animation in modern browsers (Chrome, Safari, Firefox, Edge).
