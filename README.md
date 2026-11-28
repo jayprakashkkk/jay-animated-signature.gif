@@ -11,17 +11,17 @@ High-resolution **4-slice diagonal signature** portrait of Jay Prakash with a da
 ## Direct Image URLs (HubSpot / Email / Web)
 
 - **GIF (Recommended for HubSpot & Gmail):**
-  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature-animated.gif`
+  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature.gif/main/jay-sliced-signature-animated.gif`
 - **Animated PNG (APNG):**
-  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature-animated.png`
+  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature.gif/main/jay-sliced-signature-animated.png`
 - **Static PNG:**
-  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature.png`
+  `https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature.gif/main/jay-sliced-signature.png`
 
 ## HTML / Markdown Usage
 
 ```html
 <img
-  src="https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature/main/jay-sliced-signature-animated.gif"
+  src="https://raw.githubusercontent.com/jayprakashkkk/jay-animated-signature.gif/main/jay-sliced-signature-animated.gif"
   alt="Jay Prakash Signature"
   width="224"
 />
